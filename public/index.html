@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kancheepuram Kailasanatha Temple — AI Heritage Guide</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="pill pill-gold">Pallava Heritage · c. 700 CE</span>
+        <span id="keyStatusBadge" class="pill pill-neutral">Checking mode...</span>
+      </div>
+      <h1>Kancheepuram Kailasanatha Temple Guide</h1>
+      <p class="subtitle">
+        Explore 8th-century Dravidian architecture, 58 sub-shrines, and Pallava Grantha inscriptions tailored to your curiosity level.
+      </p>
+    </div>
+  </header>
+
+  <main class="container grid-layout">
+    <section class="card controls-card">
+      <h2>1. Choose Explorer Persona & Language</h2>
+      <div class="control-group">
+        <label for="personaSelect">Explorer Mode</label>
+        <select id="personaSelect">
+          <option value="little">Little Explorer (Simple & Story-driven)</option>
+          <option value="student" selected>Student Explorer (Clear Historical Context)</option>
+          <option value="researcher">Heritage Researcher (Architectural & Epigraphic Detail)</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="langSelect">Language</label>
+        <select id="langSelect">
+          <option value="en" selected>English</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+        </select>
+      </div>
+
+      <div class="control-group checkbox-row">
+        <input type="checkbox" id="externalAiToggle" />
+        <label for="externalAiToggle">Request External LLM Deep-Dive (uses API key if configured)</label>
+      </div>
+
+      <h2>2. Ask or Pick a Quick Stop</h2>
+      <div class="quick-topics">
+        <button type="button" class="topic-btn" data-q="Who built Kailasanatha Temple and what is its history?">Pallava History</button>
+        <button type="button" class="topic-btn" data-q="Tell me about the vimana, lion pillars, and 58 sub-shrines architecture.">Architecture & Lions</button>
+        <button type="button" class="topic-btn" data-q="What are the Pallava Grantha inscriptions and royal birudas?">Grantha Inscriptions</button>
+        <button type="button" class="topic-btn" data-q="What are the visitor timings and preservation rules in Kanchipuram?">Visitor Info</button>
+      </div>
+
+      <form id="askForm" class="ask-form">
+        <label for="questionInput">Your Question</label>
+        <textarea id="questionInput" rows="3" placeholder="Ask about Rajasimha, the 58 shrines, sandstone carvings, or visiting hours..."></textarea>
+        <button type="submit" class="primary-btn">Explore Temple Answer</button>
+      </form>
+    </section>
+
+    <section class="card output-card">
+      <h2>Guide Response</h2>
+      <div id="aiNoticeBanner" class="notice-banner hidden"></div>
+      <div id="responseBox" class="response-box">
+        <h3 id="responseHeading">Welcome to Kanchipuram's Oldest Structural Stone Temple</h3>
+        <p id="responseBody">
+          Select a quick topic on the left or type your own question to begin your guided tour of Kailasanatha Temple. Everything works out of the box with zero API keys required.
+        </p>
+      </div>
+
+      <div class="highlights">
+        <h3>Key Temple Highlights</h3>
+        <ul>
+          <li><strong>Patronage:</strong> Built by Narasimhavarman II (Rajasimha) &amp; Mahendravarman III</li>
+          <li><strong>Cloister:</strong> 58 perimeter sub-shrines (<em>devakulikas</em>) with traces of 8th-century frescoes</li>
+          <li><strong>Epigraphy:</strong> Over 250 Sanskrit royal titles (<em>birudas</em>) in Pallava Grantha script</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
